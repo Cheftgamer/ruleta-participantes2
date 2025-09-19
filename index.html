@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruleta de Participantes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Pantalla de Reglas -->
+    <div id="reglas-screen">
+        <h1>Juego de Memoria</h1>
+        <div id="reglas-container">
+            <h2>Reglas del Juego:</h2>
+            <ol>
+                <li><strong>Preparación:</strong> Mezcla todas las cartas y colócalas boca abajo en una cuadrícula sobre la mesa. Coloca los dulces en un recipiente al alcance de todos los jugadores.</li>
+                <li><strong>Turno:</strong> En su turno, un jugador elige dos cartas y las voltea para que todos las vean.</li>
+                <li><strong>Coincidencia:</strong>
+                    <ul>
+                        <li>Si las dos cartas son idénticas (misma imagen y nombre), el jugador se queda con el par, <strong>gana 1 punto</strong> y <strong>recibe 2 dulces</strong> como recompensa. Luego, tiene derecho a otro turno.</li>
+                        <li>Si el jugador encuentra <strong>dos pares seguidos</strong>, recibe un <strong>bono de 3 puntos extra</strong> y <strong>4 dulces adicionales</strong>.</li>
+                    </ul>
+                </li>
+                <li><strong>No Coincidencia:</strong> Si las cartas no coinciden, el jugador las vuelve a colocar boca abajo en su lugar original, tratando de recordar dónde estaban. No gana puntos ni dulces.</li>
+                <li><strong>Fin del Juego:</strong> El juego termina cuando todas las parejas han sido encontradas. El jugador con más puntos al final del juego es el ganador. Si hay un empate en puntos, el jugador con más dulces gana.</li>
+            </ol>
+            <button id="iniciar-juego">Iniciar a Jugar</button>
+        </div>
+    </div>
+
+    <!-- Pantalla del Juego -->
+    <div id="juego-screen" style="display: none;">
+        <h1>Ruleta de Participantes</h1>
+        <div id="participantes">
+            <h2>Agregar Participantes</h2>
+            <input type="text" id="input-nombre" placeholder="Ingresa nombre">
+            <button id="agregar-participante">Agregar</button>
+            <ul id="nombres-container">
+                <!-- Aquí se mostrarán los nombres agregados -->
+            </ul>
+        </div>
+        <div id="ruleta-container">
+            <h2>Ruleta para Elegir Quién Inicia</h2>
+            <div id="flecha"></div>
+            <div id="ruleta">
+                <svg width="300" height="300" viewBox="0 0 300 300">
+                    <!-- Segmentos de la ruleta se generarán aquí -->
+                </svg>
+            </div>
+            <button id="inicio">Iniciar</button>
+        </div>
+        <div id="puntos">
+            <h2>Puntos de Participantes</h2>
+            <div id="puntos-container">
+                <!-- Inputs para puntos -->
+            </div>
+        </div>
+        <button id="finalizar">Finalizar</button>
+        <div id="resultado">
+            <!-- Aquí se mostrará el ganador -->
+        </div>
+        <p style="font-weight: bold; font-size: large;">esta pagina web fue echa por <span style="font-weight: bold; font-size: large;">cristopher</span> <span style="font-size: small;">nixbox estudios</span></span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
